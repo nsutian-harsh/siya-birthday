@@ -1,0 +1,13 @@
+@import "tailwindcss";
+@theme{--color-ivory:#f8f2e8;--color-blush:#e9c3bd;--color-lav:#b8abc6;--color-brown:#7a5646;--color-ink:#2b2729;
+--font-serif:"Cormorant Garamond",Georgia,serif;--font-sans:"DM Sans",system-ui,sans-serif;--font-hand:Caveat,cursive}
+html{scroll-behavior:smooth}
+body{background:var(--color-ivory);color:var(--color-ink);font-family:var(--font-sans);overflow-x:clip}
+body::after{content:"";position:fixed;inset:0;pointer-events:none;z-index:50;opacity:.13;mix-blend-mode:multiply;
+background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence baseFrequency='.8' numOctaves='3'/%3E%3C/filter%3E%3Crect width='160' height='160' filter='url(%23n)'/%3E%3C/svg%3E")}
+.paper{background:#fffdf8;box-shadow:0 2px 3px #4a2f2422,0 18px 35px -18px #4a2f2466}
+.tape{position:absolute;top:-12px;left:35%;width:30%;height:25px;background:#e9c3bdaa;rotate:-3deg}
+.btn{border:1px solid var(--color-ink);border-radius:48% 52% 47% 53%/60% 55% 45% 40%;padding:.8rem 1.6rem;transition:.25s;cursor:pointer}
+.btn:hover{background:var(--color-ink);color:var(--color-ivory)}
+:focus-visible{outline:2px solid var(--color-brown);outline-offset:4px}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
