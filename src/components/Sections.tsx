@@ -37,7 +37,7 @@ export function Hero() {
 }
 
 export function Moments() {
-  const layout = ["md:col-span-12 md:px-10 -rotate-1", "md:col-span-6 md:col-start-2 rotate-2", "md:col-span-3 md:col-start-9 md:mt-32 -rotate-3"];
+  const layout = ["md:col-span-12 md:px-10 -rotate-1", "md:col-span-6 md:col-start-2 rotate-2", "md:col-span-5 md:col-start-8 md:mt-24 -rotate-3"];
   return (
     <>
     <section aria-label="Three little moments" className="mx-auto grid max-w-6xl gap-16 px-8 py-24 md:grid-cols-12">

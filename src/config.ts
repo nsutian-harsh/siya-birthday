@@ -1,8 +1,8 @@
 export const config = {
   opening: { title: "A little something for you, Siya.", sub: "Because ordinary birthday wishes just wouldn’t be enough.", note: "psst... yes, this is for you.", button: "Open your little surprise →" },
-  hero: { photo: "/images/photo-1.jpg", title: ["Happy birthday, Siya,", "you little sunshine."], line: "Another year of being effortlessly adorable, unintentionally hilarious and professionally overthinking absolutely everything.", label: "The main character · today and always", note: "yes, that’s you" },
+  hero: { photo: "/images/photo-4.jpg", title: ["Happy birthday, Siya,", "you little sunshine."], line: "Another year of being effortlessly adorable, unintentionally hilarious and professionally overthinking absolutely everything.", label: "The main character · today and always", note: "yes, that’s you" },
   eyes: {
-    photo: "/images/photo-1.jpg",
+    photo: "/images/photo-4.jpg",
     // Eye region as fractions of the photo: left, top, width, height
     crop: { x: 0.285, y: 0.256, w: 0.189, h: 0.076 },
     title: "Some things deserve a closer look.", sub: "And some details are simply too beautiful to overlook.",
