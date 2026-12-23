@@ -1,6 +1,6 @@
 export const config = {
-  opening: { title: "A little something for you, Sia.", sub: "Because ordinary birthday wishes just wouldn’t be enough.", note: "psst... yes, this is for you.", button: "Open your little surprise →" },
-  hero: { photo: "/images/photo-1.jpg", title: ["Happy birthday, Sia,", "you little sunshine."], line: "Another year of being effortlessly adorable, unintentionally hilarious and professionally overthinking absolutely everything.", label: "The main character · today and always", note: "yes, that’s you" },
+  opening: { title: "A little something for you, Siya.", sub: "Because ordinary birthday wishes just wouldn’t be enough.", note: "psst... yes, this is for you.", button: "Open your little surprise →" },
+  hero: { photo: "/images/photo-1.jpg", title: ["Happy birthday, Siya,", "you little sunshine."], line: "Another year of being effortlessly adorable, unintentionally hilarious and professionally overthinking absolutely everything.", label: "The main character · today and always", note: "yes, that’s you" },
   eyes: {
     photo: "/images/photo-1.jpg",
     // Eye region as fractions of the photo: left, top, width, height
@@ -25,7 +25,7 @@ export const config = {
   letter: {
     title: "Okay, jokes aside...",
     paragraphs: [
-      "Happy birthday, Sia. You have a way of being lively that doesn’t feel like effort. You’re funny, you’re cheerful, and things are more interesting with you around. That’s worth saying out loud.",
+      "Happy birthday, Siya. You have a way of being lively that doesn’t feel like effort. You’re funny, you’re cheerful, and things are more interesting with you around. That’s worth saying out loud.",
       "I also know your mind likes to work overtime. It can replay, predict and double-check until a small thing needs its own committee. I hope this year gives it a few evenings off. You don’t have to solve everything in advance to be allowed to enjoy it.",
       "You deserve happiness that feels easy, peace that stays a while, and experiences that are as good as they looked in your head, or better.",
       "So here’s to a year of proper laughter, growth you can feel proud of, unexpected adventures and plenty of reasons to smile.",
@@ -33,6 +33,6 @@ export const config = {
     closing: "With a little extra thought put into this one.",
     signature: "— Someone who wanted to make your day a little more special.",
   },
-  finale: { title: "And before you go...", reveal: "Never stop being that wonderfully weird, funny, lively and adorable version of yourself.", wish: "Happy birthday, Sia!", button: "Replay this little experience ↗" },
+  finale: { title: "And before you go...", reveal: "Never stop being that wonderfully weird, funny, lively and adorable version of yourself.", wish: "Happy birthday, Siya!", button: "Replay this little experience ↗" },
   music: "/audio/music.mp3",
 };
