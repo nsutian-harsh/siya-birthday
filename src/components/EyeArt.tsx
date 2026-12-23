@@ -71,7 +71,7 @@ export default function EyeArt() {
     let frame = 0, start = 0;
     const draw = (t: number) => {
       start ||= t;
-      const share = still ? 1 : seen ? Math.min(1, 0.03 + ((t - start) / 4500) ** 1.6) : 0.03;
+      const share = still ? 1 : seen ? Math.min(1, 0.03 + ((t - start) / 3000) ** 1.6) : 0.03;
       const count = Math.floor(art.dots.length * share);
       ctx.clearRect(0, 0, W, art.h);
       INK.forEach((ink, c) => {
